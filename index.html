@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cole Lyles</title><meta name="description" content="Cole Lyles (@cclyles4) on AI and machine learning."><link rel="canonical" href="https://cclyles4.github.io/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="alternate" type="application/rss+xml" title="Cole Lyles" href="/rss.xml"><meta property="og:title" content="Cole Lyles"><meta property="og:description" content="Cole Lyles (@cclyles4) on AI and machine learning."><meta property="og:url" content="https://cclyles4.github.io/"><meta name="twitter:card" content="summary"><script>
+      // Apply the saved theme before the page paints (light unless the visitor picked dark).
+      if (localStorage.getItem('theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    </script><link rel="stylesheet" href="/_astro/Header.wApl3XyT.css"></head><body><header class="topbar"><div class="who"><h1 class="name"><a href="/">Cole Lyles</a></h1><p class="handle">@cclyles4</p></div><div class="actions"><nav class="tabs"><a href="/rss.xml">RSS</a><a href="https://x.com/cclyles4">X</a><a href="https://github.com/cclyles4">GitHub</a></nav><button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Light / dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8"></circle><path d="M12 4 a8 8 0 0 0 0 16 z" fill="currentColor"></path></svg></button></div></header><main class="posts"><h2>Posts</h2><p class="empty">No posts yet.</p></main><script>
+      // Light/dark toggle: crossfade the page to the other theme and remember the choice.
+      (function () {
+        var root = document.documentElement;
+        var btn = document.querySelector('.theme-toggle');
+        if (!btn) return;
+        var label = function () {
+          var dark = root.dataset.theme === 'dark';
+          btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+        };
+        label();
+        var flip = function () {
+          if (root.dataset.theme === 'dark') { delete root.dataset.theme; localStorage.setItem('theme', 'light'); }
+          else { root.dataset.theme = 'dark'; localStorage.setItem('theme', 'dark'); }
+          label();
+        };
+        btn.addEventListener('click', function () {
+          var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          // Crossfade the whole page where supported; otherwise switch instantly.
+          if (document.startViewTransition && !calm) document.startViewTransition(flip);
+          else flip();
+        });
+      })();
+    </script></body></html>
